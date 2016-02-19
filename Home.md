@@ -1,8 +1,8 @@
 ## 目录指南
 
-* [寿险测试组Wiki](PAlifeTest/home)
+* [工作计划]()
+
 * [如何编写Wiki](communicate/how-to-write-wiki)
-* test
 
 ## 外部交流
 
