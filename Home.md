@@ -2,6 +2,7 @@
 
 * [寿险测试组Wiki](PAlifeTest/home)
 * [如何编写Wiki](communicate/how-to-write-wiki)
+* test
 
 ## 外部交流
 
